@@ -87,9 +87,10 @@ flowchart TD
 Discover how computers can perform repetitive jobs,
 check for mistakes and deliver improvements automatically.
 
-| Guide | What you'll learn |
-|---|---|
-| [CI/CD](devops/ci-cd.md) | How an automated pizza shop helps explain the way software is checked, prepared and delivered. |
+| Guide | Everyday analogy | What you'll learn |
+|---|---|---|
+| [CI/CD](devops/ci-cd.md) | An automated pizza shop 🍕  | How software is checked, prepared and delivered automatically. |
+| [Terraform & Infrastructure as Code](devops/terraform.md) | A LEGO town and a building robot 🏗️  | How infrastructure is created and managed using reusable instructions. |
 
 🌱 **The library is growing!**
 
