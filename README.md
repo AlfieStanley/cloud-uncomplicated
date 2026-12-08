@@ -82,6 +82,16 @@ flowchart TD
 
 ## 📚 The learning library
 
+### 🌱 Technology Fundamentals
+
+Start your journey by understanding the technology
+that powers the digital world around us.
+
+| Guide | Everyday analogy | What you'll learn |
+|---|---|---|
+| [☁️ What is the Cloud?](fundamentals/what-is-the-cloud.md) | Running an online game | Where the cloud lives, how it works and why we use it. |
+
+
 ### 🚀 DevOps & Automation
 
 Discover how computers can perform repetitive jobs,
