@@ -1,0 +1,27 @@
+# This workflow validates repository documentation beforechanges are merged into the main branch.
+# It ensures .md files follow consistent formatting, standards and checks that internal links are nto broken.
+
+name: Documentation Validation
+on:
+ pull_request:
+   branches:
+     - main
+ workflow_dispatch:
+permissions:
+ contents: read
+jobs:
+ validate-docs:
+   name: Validate documentation
+   runs-on: ubuntu-latest
+   steps:
+     - name: Checkout repository
+       uses: actions/checkout@v7
+     - name: Validate Markdown
+       uses: DavidAnson/markdownlint-cli2-action@v25
+       with:
+         globs: '**/*.md'
+     - name: Check for broken links
+       uses: lycheeverse/lychee-action@v2
+       with:
+         args: "--offline --no-progress '**/*.md'"
+         fail: true
