@@ -1,3 +1,6 @@
+# This workflow validates repository documentation beforechanges are merged into the main branch.
+# It ensures .md files follow consistent formatting, standards and checks that internal links are nto broken.
+
 name: Documentation Validation
 on:
  pull_request:
