@@ -592,7 +592,7 @@ Some examples include:
 You don't need to memorisethese protocols just yet.
 
 For now, remember that computers need shared rules to communicate.
- 
+
 > [!NOTE]
 > A protocol is like a rulebook that
 > computers agree to follow.
