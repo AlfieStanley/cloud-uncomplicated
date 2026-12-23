@@ -28,14 +28,11 @@ Have you ever wondered...
 - How do developers update websites without breaking them?
 - What exactly is DevOps?
 
-Technology can seem complicated, especially when every
-explanation introduces five more words you don't understand.
+Technology can seem complicated, especially when every explanation introduces five more words you don't understand.
 
 **Cloud Uncomplicated is here to change that.**
 
-This repository breaks down cloud engineering, infrastructure
-and DevOps concepts using everyday examples, simple diagrams
-and plain English.
+This repository breaks down cloud engineering, infrastructure and DevOps concepts using everyday examples, simple diagrams and plain English.
 
 The goal?
 
@@ -43,8 +40,7 @@ The goal?
 
 ## 🧠 Technology doesn't have to be complicated
 
-Sometimes, the easiest way to understand technology is to
-compare it to something you already know.
+Sometimes, the easiest way to understand technology is to compare it to something you already know.
 
 | Technology | Think of it as... |
 |---|---|
@@ -82,10 +78,17 @@ flowchart TD
 
 ## 📚 The learning library
 
+### 🌐 Networking & Connectivity
+
+Discover how computers communicate, find each otherand exchange information across networks.
+
+| Guide | Everyday analogy | What you'll learn |
+|---|---|---|
+| [🌐 DNS](networking/dns.md) | A delivery driver and an address book | How computers find websites and services using friendly names. |
+
 ### 🌱 Technology Fundamentals
 
-Start your journey by understanding the technology
-that powers the digital world around us.
+Start your journey by understanding the technology that powers the digital world around us.
 
 | Guide | Everyday analogy | What you'll learn |
 |---|---|---|
@@ -94,8 +97,7 @@ that powers the digital world around us.
 
 ### 🚀 DevOps & Automation
 
-Discover how computers can perform repetitive jobs,
-check for mistakes and deliver improvements automatically.
+Discover how computers can perform repetitive jobs, check for mistakes and deliver improvements automatically.
 
 | Guide | Everyday analogy | What you'll learn |
 |---|---|---|
@@ -104,9 +106,7 @@ check for mistakes and deliver improvements automatically.
 
 🌱 **The library is growing!**
 
-New topics will be added as the repository evolves.
-One concept at a time, without overwhelming you
-with everything at once.
+New topics will be added as the repository evolves. One concept at a time, without overwhelming you with everything at once.
 
 ## 🎨 How we make learning simple
 
@@ -146,8 +146,7 @@ Think there's a topic worth exploring?
 
 Feel free to open an issue or submit a pull request.
 
-The only rule is to keep things simple, accurate
-and accessible.
+The only rule is to keep things simple, accurate and accessible.
 
 ## 💭 The philosophy
 
@@ -155,9 +154,7 @@ Technology is complicated enough.
 
 Learning about it shouldn't be.
 
-Understanding something isn't about memorising complicated
-words. It's about being able to explain how something
-works in a way that someone else can understand.
+Understanding something isn't about memorising complicated words. It's about being able to explain how something works in a way that someone else can understand.
 
 ---
 
@@ -169,7 +166,6 @@ works in a way that someone else can understand.
 
 One concept at a time.
 
-⭐ If this repository helps you understand something new,
-consider giving it a star.
+⭐ If this repository helps you understand something new, consider giving it a star.
 
 </div>
