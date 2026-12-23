@@ -331,26 +331,21 @@ Its new address is:
 
 50 Chocolate Road.
 
-Unfortunately, your notebook
-still contains the old address.
+Unfortunately, your notebook still contains the old address.
 
 You arrive at the wrong building!
 
 DNS can experience the same problem.
 
-A website might move to another server,
-giving it a different IP address.
+A website might move to another server, giving it a different IP address.
 
-Some computers might temporarily
-remember its previous address.
+Some computers might temporarily remember its previous address.
 
 This is where **TTL** comes in.
 
 TTL stands for **Time to Live**.
 
-It tells DNS systems how long
-a record can normally be cached
-before a fresh lookup is needed.
+It tells DNS systems how long a record can normally be cached before a fresh lookup is needed.
 
 | TTL | How long it represents |
 |---|---|
@@ -361,11 +356,9 @@ before a fresh lookup is needed.
 
 TTL values are measured in seconds.
 
-Imagine writing an expiry date next
-to an address in your notebook.
+Imagine writing an expiry date next to an address in your notebook.
 
-Once that time has passed,
-you need to check the address again.
+Once that time has passed, you need to check the address again.
 
 ```mermaid
 flowchart TD
@@ -383,15 +376,11 @@ flowchart TD
 ```
 
 > [!TIP]
-> A shorter TTL can help DNS changes
-> become visible sooner.
+> A shorter TTL can help DNS changes become visible sooner.
 >
-> A longer TTL allows answers to be
-> remembered for longer.
+> A longer TTL allows answers to be remembered for longer.
 
-This is one reason DNS changes
-may not be visible to everyone
-at exactly the same time.
+This is one reason DNS changes may not be visible to everyone at exactly the same time.
 
 ---
 
@@ -399,8 +388,7 @@ at exactly the same time.
 
 Your Cloud Town address book is growing.
 
-It now contains more than
-just building addresses.
+It now contains more than just building addresses.
 
 It also contains:
 
@@ -409,8 +397,7 @@ It also contains:
 - Important notes.
 - Details of other address books.
 
-DNS can store different types
-of information too.
+DNS can store different types of information too.
 
 These are called **DNS records**.
 
@@ -434,8 +421,7 @@ pizza.example → 2001:db8::10
 
 IPv6 is another type of IP address.
 
-It was designed to provide far
-more possible addresses.
+It was designed to provide far more possible addresses.
 
 ### 🔗 CNAME record
 
@@ -445,38 +431,29 @@ Connects one name to another name.
 www.pizza.example → pizza.example
 ```
 
-Imagine someone asking you to
-deliver a pizza to "The Pizza Shop".
+Imagine someone asking you to deliver a pizza to "The Pizza Shop".
 
-You know that this is another
-name for Cloud Pizza.
+You know that this is another name for Cloud Pizza.
 
 ### 📬 MX record
 
-Helps identify where email
-for a domain should be delivered.
+Helps identify where email for a domain should be delivered.
 
-Think of it as postal delivery
-instructions for a business.
+Think of it as postal delivery instructions for a business.
 
 ### 📝 TXT record
 
 Stores text information.
 
-It can be used to help prove domain
-ownership and support email security.
+It can be used to help prove domain ownership and support email security.
 
-Think of it as an important note
-inside your address book.
+Think of it as an important note inside your address book.
 
 ### 📖 NS record
 
-Identifies the authoritative
-nameservers responsible for DNS
-information about a domain.
+Identifies the authoritative name servers responsible for DNS information about a domain.
 
-Think of it as a sign telling you
-which official address book to use.
+Think of it as a sign telling you which official address book to use.
 
 ---
 
@@ -497,80 +474,62 @@ You can always come back to this table.
 
 ---
 
-## ☁️ Chapter 8: What is Azure DNS?
+## 🔐 Chapter 8: Public vs private DNS
 
-Remember our [What is the Cloud? guide](../fundamentals/what-is-the-cloud.md)?
+Imagine Cloud Town has two address books.
 
-Microsoft Azure provides computing
-services that engineers can use.
+One is available to everyone and contains the addresses of shops, restaurants and hotels.
 
-One of those services is **Azure DNS**.
+The other is only available to employees and contains the addresses of private offices and storage facilities.
 
-Imagine asking Microsoft to look after
-your official business address book.
+DNS can work in a similar way.
 
-You provide the names and addresses.
+### 🌍 Public DNS
 
-Microsoft provides the DNS hosting
-service that makes them available.
+Allows people on the internet to look up publicly available domain information.
+
+For example, finding the address of an online sweet shop.
+
+### 🔒 Private DNS
+
+Allows computers within approved networks to look up private domain information.
+
+For example, finding an internal system that employees use to manage orders.
 
 ```mermaid
 flowchart TD
-    A["🧑‍💻 Engineer"]
-    A -->|Manages DNS Records| B["☁️ Azure DNS"]
+    A["🌍 Internet User"]
+    B["💻 Internal Computer"]
 
-    B --> C["pizza.example"]
-    B --> D["api.pizza.example"]
+    A --> C["📖 Public DNS"]
+    B --> D["🔒 Private DNS"]
 
-    C --> E["🌐 Website Address"]
-    D --> F["⚙️ API Address"]
+    C --> E["🌐 Public Website"]
+    D --> F["⚙️ Internal Application"]
 
-    style A fill:#DBEAFE,color:#1E40AF
-    style B fill:#0078D4,color:#fff
+    style C fill:#DBEAFE,color:#1E40AF
+    style D fill:#FEF3C7,color:#92400E
     style E fill:#DCFCE7,color:#166534
-    style F fill:#FEF3C7,color:#92400E
+    style F fill:#E0E7FF,color:#3730A3
 ```
-
-Engineers can use Azure DNS to manage
-DNS records for their domains.
-
-### Public vs private DNS
-
-Not every address in Cloud Town
-needs to be available to everyone.
-
-Your restaurant might have:
-
-- A public entrance for customers.
-- A private entrance for employees.
-
-DNS can support a similar distinction.
 
 | DNS type | Think of it as... |
 |---|---|
 | Public DNS | An address book available to everyone. |
-| Private DNS | An address book available within approved networks. |
-
-Azure provides both public and
-private DNS hosting services.
-
-Private DNS can help applications
-find services using private addresses.
+| Private DNS | An address book for approved users and networks. |
 
 > [!IMPORTANT]
-> Private DNS does not provide security
-> by itself.
+> Keeping an address private doesn't automatically
+> make the building secure.
 >
-> Network restrictions and access
-> permissions are still important.
+> Private DNS still needs other security controls
+> to protect the applications behind it.
 
 ---
 
 ## 🚨 Chapter 9: What happens when DNS breaks?
 
-Imagine turning up for work
-and discovering that your
-delivery address book is missing.
+Imagine turning up for work and discovering that your delivery address book is missing.
 
 Your van still works.
 
@@ -580,9 +539,7 @@ But you don't know where to go!
 
 DNS problems can have a similar effect.
 
-A website might be running perfectly,
-but visitors cannot reach it using
-its usual name.
+A website might be running perfectly, but visitors cannot reach it using its usual name.
 
 ```mermaid
 flowchart TD
@@ -605,16 +562,12 @@ Some common DNS problems include:
 - An unavailable DNS server.
 - A domain name that has expired.
 
-Engineers sometimes investigate DNS
-when applications cannot communicate
-with each other.
+Engineers sometimes investigate DNS when applications cannot communicate with each other.
 
 > [!NOTE]
-> A website being unavailable doesn't
-> always mean the website is broken.
+> A website being unavailable doesn't always mean the website is broken.
 >
-> Sometimes the computer simply
-> cannot find its address.
+> Sometimes the computer simply cannot find its address.
 
 ---
 
@@ -626,24 +579,19 @@ You don't need an Azure subscription.
 
 You don't need to install special software.
 
-You just need a computer with
-an internet connection.
+You just need a computer withman internet connection.
 
-We're going to discover how
-real DNS lookups work.
+We're going to discover how real DNS lookups work.
 
 ---
 
 ### Step 1: Open your terminal
 
-If you're using Windows, open PowerShell
-or Command Prompt.
+If you're using Windows, open PowerShell or Command Prompt.
 
-If you're using a Mac or Linux,
-open Terminal.
+If you're using a Mac or Linux, open Terminal.
 
-A terminal lets you type instructions
-directly into your computer.
+A terminal lets you type instructions directly into your computer.
 
 ---
 
@@ -655,16 +603,11 @@ Run the following command:
 nslookup google.com
 ```
 
-You should see information about
-the DNS server answering your request
-and one or more addresses for Google.
+You should see information about the DNS server answering your request and one or more addresses for Google.
 
-You've just asked a DNS resolver
-to find information for you!
+You've just asked a DNS resolver to find information for you!
 
-Your results may be different
-depending on your location,
-network and DNS provider.
+Your results may be different depending on your location, network and DNS provider.
 
 ---
 
@@ -686,19 +629,14 @@ Compare the results.
 
 Do they have the same IP addresses?
 
-Why might a website have more
-than one address?
+Why might a website have more than one address?
 
 <details>
 <summary>🔍 Reveal explanation</summary>
 
-A website can use multiple addresses
-to help distribute connections,
-improve availability or serve
-different locations.
+A website can use multiple addresses to help distribute connections, improve availability or serve different locations.
 
-DNS can return more than one address
-for a particular name.
+DNS can return more than one address for a particular name.
 
 </details>
 
@@ -708,8 +646,7 @@ for a particular name.
 
 Remember MX records?
 
-These help identify where email
-should be delivered.
+These help identify where email should be delivered.
 
 Run:
 
@@ -717,11 +654,9 @@ Run:
 nslookup -type=MX gmail.com
 ```
 
-You should see information about
-mail servers associated with Gmail.
+You should see information about mail servers associated with Gmail.
 
-You've just looked up a different
-type of DNS record!
+You've just looked up a differenttype of DNS record!
 
 ---
 
@@ -733,8 +668,7 @@ Run:
 nslookup -type=NS google.com
 ```
 
-This requests the nameservers
-associated with the domain.
+This requests the nameservers associated with the domain.
 
 Remember our official address books?
 
@@ -750,8 +684,7 @@ Run:
 nslookup google.com 1.1.1.1
 ```
 
-This sends the lookup to
-Cloudflare's public DNS resolver.
+This sends the lookup to Cloudflare's public DNS resolver.
 
 Now try:
 
@@ -766,17 +699,11 @@ This uses Google's public DNS resolver.
 | 1.1.1.1 | Cloudflare |
 | 8.8.8.8 | Google |
 
-You've asked two different helpers
-to find information about
-the same website.
+You've asked two different helpers to find information about the same website.
 
-Your network may restrict access
-to external DNS resolvers,
-so these commands might not
-work everywhere.
+Your network may restrict access to external DNS resolvers, so these commands might not work everywhere.
 
-These commands do not permanently
-change your computer's DNS settings.
+These commands do not permanently change your computer's DNS settings.
 
 ---
 
@@ -788,8 +715,7 @@ Run:
 nslookup missing-website.invalid
 ```
 
-You should normally receive an error
-indicating that the name does not exist.
+You should normally receive an error indicating that the name does not exist.
 
 You might see:
 
@@ -797,14 +723,11 @@ You might see:
 Non-existent domain
 ```
 
-This type of DNS error is commonly
-known as **NXDOMAIN**.
+This type of DNS error is commonly known as **NXDOMAIN**.
 
-Your computer asked for information,
-but DNS couldn't find the requested name.
+Your computer asked for information, but DNS couldn't find the requested name.
 
-The `.invalid` domain ending is reserved
-for examples like this.
+The `.invalid` domain ending is reserved for examples like this.
 
 ---
 
@@ -819,9 +742,7 @@ Look what you've just achieved!
 - [x] Queried different DNS resolvers.
 - [x] Investigated a missing domain name.
 
-You've just performed some of the
-same basic troubleshooting tasks
-used by cloud and networking engineers!
+You've just performed some of the same basic troubleshooting tasks used by cloud and networking engineers!
 
 ---
 
@@ -844,9 +765,7 @@ a useful DNS command:
 Resolve-DnsName google.com
 ```
 
-These tools help engineers investigate
-where names point and whether DNS
-is returning the expected information.
+These tools help engineers investigate where names point and whether DNS is returning the expected information.
 
 ---
 
@@ -859,27 +778,22 @@ is returning the expected information.
 | Manually track service addresses. | Look up services using DNS records. |
 | Remember where email should go. | Use DNS email records. |
 
-DNS quietly helps keep
-the internet working.
+DNS quietly helps keep the internet working.
 
-Most of the time, you don't
-even notice it's there.
+Most of the time, you don't even notice it's there.
 
 ---
 
 ## 🎬 Watch & Learn
 
-Sometimes seeing something in action
-makes it easier to understand.
+Sometimes seeing something in action makes it easier to understand.
 
 | Resource | Creator |
 |---|---|
 | [▶️ How a DNS Server Works](https://www.youtube.com/watch?v=mpQZVYPuDGU) | PowerCert Animated Videos |
 | [📖 What is DNS?](https://www.cloudflare.com/learning/dns/what-is-dns/) | Cloudflare |
 
-The video uses animations to explain
-how DNS resolvers and different
-DNS servers work together.
+The video uses animations to explain how DNS resolvers and different DNS servers work together.
 
 > [!TIP]
 > These resources are completely optional.
@@ -914,9 +828,7 @@ What is the main purpose of DNS?
 <details>
 <summary>🔍 Reveal answer</summary>
 
-To help computers find information
-associated with domain names,
-including IP addresses.
+To help computers find information associated with domain names, including IP addresses.
 
 </details>
 
@@ -927,8 +839,7 @@ What does a DNS resolver do?
 <details>
 <summary>🔍 Reveal answer</summary>
 
-It helps find DNS information
-on behalf of your computer.
+It helps find DNS information on behalf of your computer.
 
 Think of a helpful delivery assistant.
 
@@ -936,8 +847,7 @@ Think of a helpful delivery assistant.
 
 ### Question 4
 
-Which DNS record connects a name
-to an IPv4 address?
+Which DNS record connects a name to an IPv4 address?
 
 <details>
 <summary>🔍 Reveal answer</summary>
@@ -948,8 +858,7 @@ to an IPv4 address?
 
 ### Question 5
 
-Which record helps identify where
-email should be delivered?
+Which record helps identify where email should be delivered?
 
 <details>
 <summary>🔍 Reveal answer</summary>
@@ -967,8 +876,7 @@ Why does DNS remember previous answers?
 <details>
 <summary>🔍 Reveal answer</summary>
 
-To avoid repeating unnecessary lookups
-and help return answers more quickly.
+To avoid repeating unnecessary lookups and help return answers more quickly.
 
 This is called caching.
 
@@ -981,9 +889,7 @@ What does TTL control?
 <details>
 <summary>🔍 Reveal answer</summary>
 
-How long a DNS record can normally
-be cached before a fresh lookup
-is needed.
+How long a DNS record can normally be cached before a fresh lookup is needed.
 
 TTL stands for Time to Live.
 
@@ -991,8 +897,7 @@ TTL stands for Time to Live.
 
 ### Question 8
 
-If DNS stops working, does that
-necessarily mean the website has crashed?
+If DNS stops working, does that necessarily mean the website has crashed?
 
 <details>
 <summary>🔍 Reveal answer</summary>
@@ -1001,8 +906,7 @@ necessarily mean the website has crashed?
 
 The website could still be running.
 
-Your computer might simply be unable
-to find its address.
+Your computer might simply be unable to find its address.
 
 </details>
 
@@ -1010,8 +914,7 @@ to find its address.
 
 ## 📖 Your new vocabulary
 
-Look how much you've learned just
-by becoming a delivery driver!
+Look how much you've learned just by becoming a delivery driver!
 
 | Word | Simple explanation |
 |---|---|
@@ -1061,8 +964,7 @@ flowchart TD
 >
 > DNS is the address book.
 >
-> The DNS resolver is the helpful assistant
-> who finds the address for you.
+> The DNS resolver is the helpful assistant who finds the address for you.
 
 You provide the name.
 
@@ -1080,15 +982,13 @@ You've just discovered how computers find their way around the internet.
 
 You've explored domain names, IP addresses, DNS records, caching and much more.
 
-You've even performed your own
-real DNS lookups!
+You've even performed your own real DNS lookups!
 
 No complicated textbooks.
 
 No previous networking experience.
 
-Just a delivery driver, an address book
-and a little curiosity.
+Just a delivery driver, an address book and a little curiosity.
 
 🚚 ➡️ 📖 ➡️ 🌐
 
