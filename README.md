@@ -84,6 +84,7 @@ Discover how computers communicate, find each otherand exchange information acro
 
 | Guide | Everyday analogy | What you'll learn |
 |---|---|---|
+| [🌐 What is a Network?](networking/what-is-a-network.md) | A town connected by roads | How devices connect, communicate and share information. |
 | [🌐 DNS](networking/dns.md) | A delivery driver and an address book | How computers find websites and services using friendly names. |
 
 ### 🌱 Technology Fundamentals
